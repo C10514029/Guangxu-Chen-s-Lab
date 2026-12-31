@@ -178,6 +178,16 @@
       "name_zh": "戴晶"
     },
     {
+      "year": "2022",
+      "degree": "PhD",
+      "name": "Jin Yang（杨金）",
+      "email": "Yangjin_0127@163.com",
+      "research": "Interfacial/surface regulation of metal oxides for catalytic CO oxidation",
+      "undergraduate_school": "East China University of Technology",
+      "photo": "",
+      "name_zh": "杨金"
+    },
+    {
       "year": "2023",
       "degree": "Master",
       "name": "Weiwei Zhou（周维玮）",
@@ -208,6 +218,26 @@
       "name_zh": "孙沛霖"
     },
     {
+      "year": "2023",
+      "degree": "Master",
+      "name": "Haonan Wang（王浩南）",
+      "email": "haonan_wang1@163.com",
+      "research": "Electrocatalytic CO2 reduction",
+      "undergraduate_school": "Liaoning Petrochemical University",
+      "photo": "",
+      "name_zh": "王浩南"
+    },
+    {
+      "year": "2023",
+      "degree": "Master",
+      "name": "Haohang Qin（秦浩航）",
+      "email": "183409031@qq.com",
+      "research": "Small-molecule oxidation",
+      "undergraduate_school": "Northwest A&F University",
+      "photo": "",
+      "name_zh": "秦浩航"
+    },
+    {
       "year": "2025",
       "degree": "Master",
       "name": "Tuo Wu（吴拓）",
@@ -231,17 +261,6 @@
     }
   ],
   "Graduate": {
-    "2022": [
-      {
-        "degree": "PhD",
-        "name": "Jin Yang（杨金）",
-        "email": "Yangjin_0127@163.com",
-        "research": "Interfacial/surface regulation of metal oxides for catalytic CO oxidation",
-        "undergraduate_school": "East China University of Technology",
-        "photo": "",
-        "name_zh": "杨金"
-      }
-    ],
     "2023": [
       {
         "degree": "PhD",
@@ -269,24 +288,6 @@
         "undergraduate_school": "Dalian University of Technology",
         "photo": "",
         "name_zh": "覃琪珍"
-      },
-      {
-        "degree": "Master",
-        "name": "Haonan Wang（王浩南）",
-        "email": "haonan_wang1@163.com",
-        "research": "Electrocatalytic CO2 reduction",
-        "undergraduate_school": "Liaoning Petrochemical University",
-        "photo": "",
-        "name_zh": "王浩南"
-      },
-      {
-        "degree": "Master",
-        "name": "Haohang Qin（秦浩航）",
-        "email": "183409031@qq.com",
-        "research": "Small-molecule oxidation",
-        "undergraduate_school": "Northwest A&F University",
-        "photo": "",
-        "name_zh": "秦浩航"
       }
     ],
     "2024": [
